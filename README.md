@@ -307,7 +307,8 @@ Este proyecto me permitió desarrollar y consolidar conocimientos en:
 ## 🌟 Capturas de Pantalla
 
 ### Página Principal
-![Hero Section](img.png)
+![Hero Section](<img width="1900" height="1078" alt="image" src="https://github.com/user-attachments/assets/58ce6eba-7105-49f9-858c-bc14f11cc56f" />
+)
 
 ### Planes de Suscripción
 Tres opciones de planes con precios competitivos y características claras.
